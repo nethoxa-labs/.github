@@ -17,7 +17,7 @@ In 2026 alone, Raidan has found many bugs in Ethereum mainnet, including 22 P2P 
 
 ## Open Source
 
-We have open sourced **[raidan-sdk](https://github.com/nethoxa-labs/raidan-sdk)**:
+- **[raidan-sdk](https://github.com/nethoxa-labs/raidan-sdk)**:
 independent Go building blocks for interacting with Ethereum clients at the p2p
 layer.
 
