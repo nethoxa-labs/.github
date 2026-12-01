@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./brand/logo.svg" alt="Nethoxa Labs logo" width="112" />
+  <img src="./brand/logo-avatar.png" alt="Nethoxa Labs logo" width="112" />
 </p>
 
 Nethoxa Labs builds **Nemo** for deterministic offensive security verification of critical software with zero false positives.
