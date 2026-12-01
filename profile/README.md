@@ -2,26 +2,11 @@
   <img src="./brand/logo.svg" alt="Nethoxa Labs logo" width="112" />
 </p>
 
-Nethoxa Labs is an offensive-security research lab building **Raidan**, an
-attack platform for Ethereum clients.
+Nethoxa Labs builds **Nemo** for deterministic offensive security verification of critical software — zero false positives.
 
-Raidan automates the path from invariant to payload to attack. It starts from a
-hand-crafted catalogue, runs payloads across client implementations, and keeps
-every crash, divergence, log, and triggering input ready for replay.
+We started on Ethereum clients and distributed systems (**137 confirmed findings, 78 public upstream fixes across 23 projects**; [nethoxa.com/findings](https://nethoxa.com/findings)) and are expanding to embedded/RTOS firmware, VPN/TLS stacks, autonomous systems, and sovereign critical infrastructure.
 
-Raidan also runs client stress tests, controlled chaos scenarios, and a
-proprietary genetic fuzzer built from our experience developing this class of
-offensive tooling, all runnable from the app, via MCP or via GitHub PRs, so no bug goes to production uncaught.
-
-In 2026 alone, Raidan has found many bugs in Ethereum mainnet, including 22 P2P crashes and 40+ client divergences, as well as 2 full network shutdowns in Polygon PoS.
-
-## Open Source
-
-- **[raidan-sdk](https://github.com/nethoxa-labs/raidan-sdk)**:
-independent Go building blocks for interacting with Ethereum clients at the p2p
-layer.
-
-## Learn More
+## Contact
 
 - Website: [nethoxa.com](https://nethoxa.com)
-- Let's talk: [hello@nethoxa.com](mailto:hello@nethoxa.com)
+- Email: [hello@nethoxa.com](mailto:hello@nethoxa.com)
